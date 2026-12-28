@@ -1,0 +1,6 @@
+{
+  "name": "Campaña de Helike (237–228 a. C.)",
+  "description": "Juego de estrategia táctica por turnos de 20 niveles entre Cartago (Amílcar Barca) y la coalición íbera de Orisón.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
